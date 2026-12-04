@@ -1,13 +1,25 @@
-![FountainSet — From script to set](branding/github-banner-1280x640.png)
-
 # FountainSet
 
-**From script to set.** A fast, clean, offline technical script and shot list for Android.
+<p align="center">
+ <img width="512" height="512" alt="app-icon-512" src="https://github.com/user-attachments/assets/24d27b16-009c-4829-bbe9-1598ead76034" />
+</p>
+
+<p align="center">
+ <b>From script to set.</br>
+</p>
+<p align="center">
+  A fast, clean, offline technical script and shot list for Android.
+</p>
 
 [![Android](https://img.shields.io/badge/Android-5.0%2B-3DDC84?logo=android&logoColor=white)](#installation)
 [![Version](https://img.shields.io/badge/version-1.2.0-6B5B95)](https://github.com/maxipdnr100/FountainSet/releases)
 [![License](https://img.shields.io/badge/license-MIT-2B2B2B)](LICENSE)
 [![Flutter](https://img.shields.io/badge/Flutter-3.24-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
+
+---
+
+<img width="1280" height="640" alt="github-banner-1280x640" src="https://github.com/user-attachments/assets/caa743f1-27e4-4ad6-8837-4b682fd141a5" />
+
 
 <!-- Badge placeholders: add these when they exist.
 [![Google Play](https://img.shields.io/badge/Google%20Play-coming%20soon-414141?logo=googleplay&logoColor=white)](#roadmap)
@@ -140,13 +152,13 @@ it from its GitHub releases — it never fails silently.
 All screenshots show FountainSet 1.2.0 in English, light theme, with sample
 project data. High-resolution files are in [`screenshots/`](screenshots).
 
-| Projects | Scene and shots | Technical script |
-| :---: | :---: | :---: |
-| ![Projects](screenshots/01-home-projects.png) | ![Scene with shots](screenshots/02-scene-shots.png) | ![Technical script preview](screenshots/03-technical-script-preview.png) |
+<img width="1080" height="2400" alt="06-settings" src="https://github.com/user-attachments/assets/966524c5-a6e5-4ba9-a661-2e65334ca2fe" />
+<img width="1080" height="2400" alt="05-export-share" src="https://github.com/user-attachments/assets/ae273076-995f-4a49-a8af-b2596ebb4670" />
+<img width="1080" height="2400" alt="04-shooting-day" src="https://github.com/user-attachments/assets/d0c95b11-2c6a-4582-a15b-7d50c2066736" />
+<img width="1080" height="2400" alt="03-technical-script-preview" src="https://github.com/user-attachments/assets/7d05462d-dc7a-4776-ae89-ef94bf9d9da4" />
+<img width="1080" height="2400" alt="02-scene-shots" src="https://github.com/user-attachments/assets/0f02d27c-e3bb-4d8f-a876-d642f3710193" />
+<img width="1080" height="2400" alt="01-home-projects" src="https://github.com/user-attachments/assets/2c4d0b3c-d089-43a4-9558-646c1814656e" />
 
-| Shooting day | Export and share | Settings |
-| :---: | :---: | :---: |
-| ![Shooting day](screenshots/04-shooting-day.png) | ![Export and share](screenshots/05-export-share.png) | ![Settings](screenshots/06-settings.png) |
 
 ---
 
